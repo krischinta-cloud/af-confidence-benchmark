@@ -170,5 +170,5 @@ covariates were examined, and p-values should be read against that number.
 
 All code, the benchmark definitions, the frozen thresholds and the result
 tables are at https://github.com/krischinta-cloud/af-confidence-benchmark. The released version of that repository is archived at https://doi.org/10.5281/zenodo.25583263. The raw AlphaFold Server output archives
-are deposited at <Zenodo DOI>. Figures regenerate from the committed result
+are deposited at https://doi.org/10.5281/zenodo.25583763. Figures regenerate from the committed result
 tables with `code/make_figures.py` and `code/make_fig_redundancy.py`.
