@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# raw AlphaFold Server output: too large for the repository
+*.zip
+holdout_jobs/
+bench_zips/
