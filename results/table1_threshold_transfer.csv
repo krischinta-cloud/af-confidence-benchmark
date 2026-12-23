@@ -1,0 +1,13 @@
+Metric,Frozen rule,"Recall, 28 fitting","Recall, 71 held out",Decoys admitted,Precision
+pose convergence,pose <= 2.59,0.571,0.535,10,0.792
+pDockQ,pdockq >= 0.3156,0.393,0.366,2,0.929
+ipSAE + pose gate,ipsae >= 0.50 and pose <= 1.85,0.5,0.366,3,0.897
+ranking score,ranking_score >= 0.9,0.393,0.31,0,1.0
+chain-pair ipTM,pair_iptm >= 0.848,0.464,0.296,0,1.0
+ipTM,iptm >= 0.848,0.464,0.296,0,1.0
+interface PAE,ipae <= 1.958,0.214,0.197,0,1.0
+ipSAE,ipsae >= 0.829,0.321,0.099,0,1.0
+interface pLDDT,iface_plddt >= 95.53,0.107,0.099,0,1.0
+pDockQ2,pdockq2 >= 0.8597,0.107,0.099,0,1.0
+contact count,n_contacts >= 101,0.036,0.014,1,0.5
+chain-pair PAE min,pae_min <= 0.782,0.071,0.0,0,
