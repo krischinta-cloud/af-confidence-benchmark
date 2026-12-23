@@ -1,0 +1,80 @@
+{
+ "ipsae": {
+  "threshold": 0.829,
+  "higher_is_better": true,
+  "train_recall": 0.321,
+  "train_admitted": 9
+ },
+ "pose": {
+  "threshold": 2.59,
+  "higher_is_better": false,
+  "train_recall": 0.571,
+  "train_admitted": 16
+ },
+ "iptm": {
+  "threshold": 0.8480000000000001,
+  "higher_is_better": true,
+  "train_recall": 0.464,
+  "train_admitted": 13
+ },
+ "ranking_score": {
+  "threshold": 0.9,
+  "higher_is_better": true,
+  "train_recall": 0.393,
+  "train_admitted": 11
+ },
+ "pair_iptm": {
+  "threshold": 0.8480000000000001,
+  "higher_is_better": true,
+  "train_recall": 0.464,
+  "train_admitted": 13
+ },
+ "pae_min": {
+  "threshold": 0.782,
+  "higher_is_better": false,
+  "train_recall": 0.071,
+  "train_admitted": 2
+ },
+ "ipae": {
+  "threshold": 1.958402812241522,
+  "higher_is_better": false,
+  "train_recall": 0.214,
+  "train_admitted": 6
+ },
+ "pdockq": {
+  "threshold": 0.3155630431460941,
+  "higher_is_better": true,
+  "train_recall": 0.393,
+  "train_admitted": 11
+ },
+ "pdockq2": {
+  "threshold": 0.8597152339265381,
+  "higher_is_better": true,
+  "train_recall": 0.107,
+  "train_admitted": 3
+ },
+ "iface_plddt": {
+  "threshold": 95.52768792270533,
+  "higher_is_better": true,
+  "train_recall": 0.107,
+  "train_admitted": 3
+ },
+ "n_contacts": {
+  "threshold": 101.0,
+  "higher_is_better": true,
+  "train_recall": 0.036,
+  "train_admitted": 1
+ },
+ "GATE": {
+  "rule": "ipsae >= 0.50 and pose <= 1.85",
+  "ipsae_min": 0.5,
+  "pose_max": 1.85,
+  "train_recall": 0.5,
+  "train_admitted": 14
+ },
+ "_meta": {
+  "fitted_on": "28-pair benchmark (56 jobs)",
+  "criterion": "highest recall admitting zero decoys",
+  "note": "frozen before the held-out set was scored; do not refit"
+ }
+}
