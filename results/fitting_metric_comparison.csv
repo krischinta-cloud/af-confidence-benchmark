@@ -1,0 +1,13 @@
+metric,AUC,best acc,precision,recall,FP
+ipSAE,0.84,0.804,0.793,0.821,6
+ipTM,0.84,0.821,0.821,0.821,5
+chain-pair ipTM,0.84,0.821,0.821,0.821,5
+interface PAE,0.823,0.804,0.815,0.786,5
+AF ranking score,0.818,0.804,0.815,0.786,5
+interface pLDDT,0.812,0.821,0.846,0.786,4
+pDockQ2,0.812,0.804,0.793,0.821,6
+chain-pair PAE min,0.809,0.786,0.808,0.75,5
+pose convergence (A),0.8,0.786,0.944,0.607,1
+pDockQ,0.769,0.732,0.667,0.929,13
+contact count,0.524,0.571,0.548,0.821,19
+ipSAE>=0.50 AND pose<=1.85,,0.75,1.0,0.5,0

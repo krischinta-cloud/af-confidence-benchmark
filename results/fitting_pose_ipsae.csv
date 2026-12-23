@@ -1,0 +1,57 @@
+job,kind,ipsae,iptm,nif,pose,pdb,flag
+B_10LG_decoy,decoy,0.0155,0.35,2,12.09,10LG,
+B_10LG_real,real,0.7013,0.882,218,0.52,10LG,
+B_11CM_decoy,decoy,0.0474,0.538,30,3.5,11CM,enzyme-substrate (ZnO7 protease + substrate + Zn)
+B_11CM_real,real,0.7353,0.9,181,1.1,11CM,enzyme-substrate (ZnO7 protease + substrate + Zn)
+B_21CP_decoy,decoy,0.0689,0.44,41,14.34,21CP,
+B_21CP_real,real,0.8432,0.868,148,6.96,21CP,
+B_29TJ_decoy,decoy,0.0162,0.476,7,3.73,29TJ,antibody receptor (scFv no.18)
+B_29TJ_real,real,0.1254,0.688,71,4.11,29TJ,antibody receptor (scFv no.18)
+B_36OU_decoy,decoy,0.5566,0.674,117,4.14,36OU,
+B_36OU_real,real,0.849,0.872,119,1.09,36OU,
+B_39IW_decoy,decoy,0.0454,0.588,26,6.36,39IW,
+B_39IW_real,real,0.8833,0.906,246,1.38,39IW,
+B_7AXV_decoy,decoy,0.3174,0.618,207,6.26,7AXV,
+B_7AXV_real,real,0.8859,0.96,350,0.25,7AXV,
+B_7DW6_decoy,decoy,0.0207,0.468,12,12.68,7DW6,enzyme-substrate (Mpro H41A dead mutant + substrate)
+B_7DW6_real,real,0.0207,0.444,5,9.18,7DW6,enzyme-substrate (Mpro H41A dead mutant + substrate)
+B_7EP7_decoy,decoy,0.015,0.478,9,4.68,7EP7,
+B_7EP7_real,real,0.7401,0.776,337,0.93,7EP7,
+B_7JZQ_decoy,decoy,0.7984,0.828,87,2.73,7JZQ,designed chain (LyCALPMB peptidomimetic)
+B_7JZQ_real,real,0.8846,0.89,87,0.83,7JZQ,designed chain (LyCALPMB peptidomimetic)
+B_7OIT_decoy,decoy,0.0407,0.58,20,3.74,7OIT,
+B_7OIT_real,real,0.2363,0.682,128,1.57,7OIT,
+B_7OVX_decoy,decoy,0.2051,0.592,101,4.23,7OVX,designed chain (selected 'Peptide G')
+B_7OVX_real,real,0.0247,0.46,9,5.34,7OVX,designed chain (selected 'Peptide G')
+B_7OXU_decoy,decoy,0.0219,0.558,8,4.49,7OXU,
+B_7OXU_real,real,0.8457,0.96,250,1.43,7OXU,
+B_7P72_decoy,decoy,0.0135,0.368,2,17.38,7P72,
+B_7P72_real,real,0.7176,0.626,107,23.46,7P72,
+B_7P9W_decoy,decoy,0.0192,0.354,11,14.87,7P9W,
+B_7P9W_real,real,0.8425,0.88,163,1.85,7P9W,
+B_7PDQ_decoy,decoy,0.0148,0.442,6,11.98,7PDQ,
+B_7PDQ_real,real,0.7457,0.848,232,1.21,7PDQ,
+B_7Q51_decoy,decoy,0.6207,0.76,209,3.09,7Q51,
+B_7Q51_real,real,0.5045,0.712,197,3.64,7Q51,
+B_7Q5X_decoy,decoy,0.0136,0.462,12,11.17,7Q5X,"enzyme-substrate (PHD2 + HIF2A substrate, 7 ligands)"
+B_7Q5X_real,real,0.8641,0.86,226,1.36,7Q5X,"enzyme-substrate (PHD2 + HIF2A substrate, 7 ligands)"
+B_7QBS_decoy,decoy,0.0181,0.482,3,6.57,7QBS,"enzyme-substrate (Mmp10 + substrate, 5 cofactors)"
+B_7QBS_real,real,0.016,0.406,2,9.55,7QBS,"enzyme-substrate (Mmp10 + substrate, 5 cofactors)"
+B_7QCQ_decoy,decoy,0.0134,0.266,1,14.71,7QCQ,antibody receptor (VHH Z70)
+B_7QCQ_real,real,0.0203,0.342,7,2.59,7QCQ,antibody receptor (VHH Z70)
+B_7QFM_decoy,decoy,0.0235,0.528,9,3.44,7QFM,enzyme-substrate (Pim1 kinase + Pimtide)
+B_7QFM_real,real,0.829,0.81,280,1.18,7QFM,enzyme-substrate (Pim1 kinase + Pimtide)
+B_7QTP_decoy,decoy,0.6771,0.71,101,3.29,7QTP,
+B_7QTP_real,real,0.7079,0.728,101,3.7,7QTP,
+B_7QWV_decoy,decoy,0.1057,0.58,57,5.91,7QWV,
+B_7QWV_real,real,0.6231,0.79,131,2.9,7QWV,
+B_7R1V_decoy,decoy,0.0,0.306,0,8.23,7R1V,non-ribosomal macrocycle + membrane barrel (dynobactin/BamA)
+B_7R1V_real,real,0.0163,0.482,7,5.13,7R1V,non-ribosomal macrocycle + membrane barrel (dynobactin/BamA)
+B_7RAE_decoy,decoy,0.0519,0.666,20,3.33,7RAE,
+B_7RAE_real,real,0.7837,0.918,253,0.4,7RAE,
+B_7RK3_decoy,decoy,0.0222,0.596,5,7.31,7RK3,enzyme-substrate (NMT1 + ARF6 N-terminal substrate)
+B_7RK3_real,real,0.5634,0.848,384,0.23,7RK3,enzyme-substrate (NMT1 + ARF6 N-terminal substrate)
+B_7RMA_decoy,decoy,0.0661,0.438,40,6.26,7RMA,designed chain (phage-display ubiquitin variant as receptor)
+B_7RMA_real,real,0.4611,0.736,76,7.51,7RMA,designed chain (phage-display ubiquitin variant as receptor)
+B_7RUP_decoy,decoy,0.0675,0.402,35,9.66,7RUP,
+B_7RUP_real,real,0.5168,0.624,73,4.61,7RUP,
