@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/github/1509319779.svg)](https://doi.org/10.5281/zenodo.25583262)
+
 # Confidence metrics for AlphaFold peptide–protein complexes: a held-out benchmark
 
 A benchmark of 99 peptide–protein complexes, each paired with a
