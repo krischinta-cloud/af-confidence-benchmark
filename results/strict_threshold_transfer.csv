@@ -1,0 +1,13 @@
+metric,recall,decoys_admitted,precision,n
+ipSAE,0.06,0,1.0,50
+pose convergence,0.52,7,0.788,50
+ipTM,0.22,0,1.0,50
+ranking score,0.28,0,1.0,50
+chain-pair ipTM,0.22,0,1.0,50
+chain-pair PAE min,0.0,0,,50
+interface PAE,0.18,0,1.0,50
+pDockQ,0.42,1,0.955,50
+pDockQ2,0.06,0,1.0,50
+interface pLDDT,0.06,0,1.0,50
+contact count,0.02,1,0.5,50
+GATE,0.32,2,0.889,50
