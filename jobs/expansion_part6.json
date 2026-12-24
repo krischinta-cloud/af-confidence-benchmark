@@ -1,0 +1,618 @@
+[
+ {
+  "name": "B3_7OXK_real",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "MKVGQDKVVTIRYTLQVEGEVLDQGELSYLHGHRNLIPGLEEALEGREEGEAFQAHVPAEKAYGPHDPEGVQVVPLSAFPEDAEVVPGAQFYAQDMEGNPMPLTVVAVEGEEVTVDFNHPLAGKDLDFQVEVVKVREATPEELLHGHAHPGHHHHHH",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "TRYKNAKMLPFAFGA",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_7OXK_decoy",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "MKVGQDKVVTIRYTLQVEGEVLDQGELSYLHGHRNLIPGLEEALEGREEGEAFQAHVPAEKAYGPHDPEGVQVVPLSAFPEDAEVVPGAQFYAQDMEGNPMPLTVVAVEGEEVTVDFNHPLAGKDLDFQVEVVKVREATPEELLHGHAHPGHHHHHH",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "YFTAAAKRNKPFGLM",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_7Z8Y_real",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "GSGGSGGITEAQARAIVNSALKLYSQDKTGMVDFALESGGGSILSTRCSETYETKTALMSLFGIPLWYFSQSPRVVIQPDIYPGNCWAFKGSQGYLVVRLSMMIHPAAFTLEHIPKTLSPTGNISSAPKDFAVYGLENEYQEEGQLLGQFTYDQDGESLQMFQALKRPDDTAFQIVELRIFSNWGHPEYTCLYRFRVHGEPVK",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "GSMEDSWTSLEHILWPFTRLRHNGPPPV",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_7Z8Y_decoy",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "GSGGSGGITEAQARAIVNSALKLYSQDKTGMVDFALESGGGSILSTRCSETYETKTALMSLFGIPLWYFSQSPRVVIQPDIYPGNCWAFKGSQGYLVVRLSMMIHPAAFTLEHIPKTLSPTGNISSAPKDFAVYGLENEYQEEGQLLGQFTYDQDGESLQMFQALKRPDDTAFQIVELRIFSNWGHPEYTCLYRFRVHGEPVK",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "NRWLHSFMVLTSWHIGPDLGEEPPTRSP",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_8XPF_real",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "MDSKSIAAELATRGYALVPDFLTGDALTEAVAAIETYFPDPEADDSTADDVAALKHAVPFPFTSNALNRHPLDLRVISVVEELLGTTDLRMTSSFIQAKYGTAYGESKDQRLHNDAWAASSLVHPRADGVYQRVYGILYLTDVTEDTAPTYVVDRAAHLGVPLLTPEGTGAYSKEAYPELYERERPVVVSKGSLLLFVGDIVHRGSAYHGHLGRRLALFFNIHGAQARWTDKHLWSLRPAHPDWGTFRDLMIELEPRQRHLLGFPPPGDDYWTEETIKHLSEMYPGIDVEPYLPARVASKLAAALEHHHHHH",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "WYGWASNDGEGVAII",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_8XPF_decoy",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "MDSKSIAAELATRGYALVPDFLTGDALTEAVAAIETYFPDPEADDSTADDVAALKHAVPFPFTSNALNRHPLDLRVISVVEELLGTTDLRMTSSFIQAKYGTAYGESKDQRLHNDAWAASSLVHPRADGVYQRVYGILYLTDVTEDTAPTYVVDRAAHLGVPLLTPEGTGAYSKEAYPELYERERPVVVSKGSLLLFVGDIVHRGSAYHGHLGRRLALFFNIHGAQARWTDKHLWSLRPAHPDWGTFRDLMIELEPRQRHLLGFPPPGDDYWTEETIKHLSEMYPGIDVEPYLPARVASKLAAALEHHHHHH",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "EYDGWGWIGASANIV",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_9OHR_real",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "GPSTSLSCKQCQETEITTKNEIFSLSLSGPMAAYVNPHGYVHETLTVYKASNLNLIGRPSTEHSWFPGYAWTVAQCKICASHIGWKFTATKKDMSPQKFWGLTRSALLPTI",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "GGERPFHCNQCGASFTQKGNLLRHIKLHSG",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_9OHR_decoy",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "GPSTSLSCKQCQETEITTKNEIFSLSLSGPMAAYVNPHGYVHETLTVYKASNLNLIGRPSTEHSWFPGYAWTVAQCKICASHIGWKFTATKKDMSPQKFWGLTRSALLPTI",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "ELHILQNHLHCGGGKFCPAFKGSTNRRGSQ",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_7WHU_real",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "MTLGRRLACLFLACVLPALLLGGTALASEIVGGRRARPHAWPFMVSLQLRGGHFCGATLIAPNFVMSAAHCVANVNVRAVRVVLGAHNLSRREPTRQVFAVQRIFENGYDPVNLLNDIVILQLNGSATINANVQVAQLPAQGRRLGNGVQCLAMGWGLLGRNRGIASVLQELNVTVVTSLCRRSNVCTLVRGRQAGVCFGDSGSPLVCNGLIHGIASFVRGGCASGLYPDAFAPVAQFVNWIDSIIQRSEDNPCPHPRDPDPASRTH",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "VSSPVSTM",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_7WHU_decoy",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "MTLGRRLACLFLACVLPALLLGGTALASEIVGGRRARPHAWPFMVSLQLRGGHFCGATLIAPNFVMSAAHCVANVNVRAVRVVLGAHNLSRREPTRQVFAVQRIFENGYDPVNLLNDIVILQLNGSATINANVQVAQLPAQGRRLGNGVQCLAMGWGLLGRNRGIASVLQELNVTVVTSLCRRSNVCTLVRGRQAGVCFGDSGSPLVCNGLIHGIASFVRGGCASGLYPDAFAPVAQFVNWIDSIIQRSEDNPCPHPRDPDPASRTH",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "SVTSMPSV",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_8U77_real",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "SVKGSVDLEKLAFGLTKLNEDDLVGVVQMVTDNKTPEMNVTNNVEEGEFIIDLYSLPEGLLKSLWDYVKKNT",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "EPKLLLKINLKK",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_8U77_decoy",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "SVKGSVDLEKLAFGLTKLNEDDLVGVVQMVTDNKTPEMNVTNNVEEGEFIIDLYSLPEGLLKSLWDYVKKNT",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "NKLLLIKLEKPK",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_8QFZ_real",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "MYDFTNCDFEKIKAAYLSTISKDLITYMSGTKSTEFNNTVSCSNRPHCLTEIQSLTFNPTAGCASLAKEMFAMKTKAALAIWCPGYSETQINATQAMKKRRKRKVTTNKCLEQVSQLQGLWRRFNRPL",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "CHWLENCWRGFC",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_8QFZ_decoy",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "MYDFTNCDFEKIKAAYLSTISKDLITYMSGTKSTEFNNTVSCSNRPHCLTEIQSLTFNPTAGCASLAKEMFAMKTKAALAIWCPGYSETQINATQAMKKRRKRKVTTNKCLEQVSQLQGLWRRFNRPL",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "FHLCGWRNWCCE",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_8EQ5_real",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "GAMGSIKEIAITHHVKEGHEKADPSQFELLKVLGQGSFGKVFLVKKISGSDARQLYAMKVLKKATLKVRDRVRTKMERDILVEVNHPFIVKLHYAFQTEGKLYLILDFLRGGDLFTRLSKEVMFTEEDVKFYLAELALALDHLHSLGIIYRDLKPENILLDEEGHIKLTDFGLSKESIDHEKKAYSFCGTVEYMAPEVVNRRGHTQSADWWSFGVLMFEMLTGTLPFQGKDRKETMTMILKAKLGMPQFLSPEAQSLLRMLFKRNPANRLGAGPDGVEEIKRHSFFSTIDWNKLYRREIHPPFKP",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "STIHNEAELGDDDVFTTATDSSSNSSQKRE",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_8EQ5_decoy",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "GAMGSIKEIAITHHVKEGHEKADPSQFELLKVLGQGSFGKVFLVKKISGSDARQLYAMKVLKKATLKVRDRVRTKMERDILVEVNHPFIVKLHYAFQTEGKLYLILDFLRGGDLFTRLSKEVMFTEEDVKFYLAELALALDHLHSLGIIYRDLKPENILLDEEGHIKLTDFGLSKESIDHEKKAYSFCGTVEYMAPEVVNRRGHTQSADWWSFGVLMFEMLTGTLPFQGKDRKETMTMILKAKLGMPQFLSPEAQSLLRMLFKRNPANRLGAGPDGVEEIKRHSFFSTIDWNKLYRREIHPPFKP",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "DTTDSTSEQFNDAARNEHEITSSSGVKDLS",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_9EF3_real",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "GVSEIRHTADRWRVSLDVNHFAPDELTVKTKDGVVEITGKHEERQDEHGYISRCFTRKYTLPPGVDPTQVSSSLSPEGTLTVEAPMPK",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "EITIPVTFE",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_9EF3_decoy",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "GVSEIRHTADRWRVSLDVNHFAPDELTVKTKDGVVEITGKHEERQDEHGYISRCFTRKYTLPPGVDPTQVSSSLSPEGTLTVEAPMPK",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "ITPFVEEIT",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_8Y47_real",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "GPSSSKSEENISLVYEIDGTEALGSCLRVRPCSNDAPDLSKCTIQWYRSSSDGSKKELISGATKSVYAPEPFDVGRVLHADIIYDGHSLSLSTVGKIDPAAGLGSYVEALVRKHDVDFNVVVTQMSGEDHTSESIHLFHVGKMRIKLCKGKTVIAKEYYSSAMQLCGVRGGGNAAAQALYWQAKKGVSFVIAFESERERNAAIMLARRFACDCNVTLAGPEDRTETGQSP",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "GGSDPAISKDVVLSSSSFLRA",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_8Y47_decoy",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "GPSSSKSEENISLVYEIDGTEALGSCLRVRPCSNDAPDLSKCTIQWYRSSSDGSKKELISGATKSVYAPEPFDVGRVLHADIIYDGHSLSLSTVGKIDPAAGLGSYVEALVRKHDVDFNVVVTQMSGEDHTSESIHLFHVGKMRIKLCKGKTVIAKEYYSSAMQLCGVRGGGNAAAQALYWQAKKGVSFVIAFESERERNAAIMLARRFACDCNVTLAGPEDRTETGQSP",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "GLDSVFRSGSKDLASPASIVS",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_9HDK_real",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "GPKDQPIDTDDIDEDDESGHNIILNIISQLRPGCDLTRITLPTFILEKKSMLERVTNQLQFPEFLLQAHSEKDPLKRFLYVMKWYLAGWHIAPKAVKKPLNPVLGEYFTAYWDLPNKQQAYYISEQTSHHPPECAYFYMIPESSIRVDGVVIPKSRFLGNSSAAMMDGSTVLQFLDIKDGNGKPEKYVLTQPNVYVRGILFGKMRIELGDHMIIKSPNFQADIEFKTKGYVFGTYDAIEGTVKDYDGNAYYEISGKWNDVMYLKDLKQPRSSPKVFLDTHKESPLRPKVRPLSEQGEYESRKLWKKVTDALAVRNHPVATEEKFQIEDHQRQLAKKRIEDGVEFHPKLFRRSKPGEDLDYCIYKNIPVDEDPEKQIRSILQIAPILPGQQFTDKFFIPAFEKIKSQKKMIENEKQNPAKQA",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "VAGATLPETIPTSKNYYLRFDEDGK",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_9HDK_decoy",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "GPKDQPIDTDDIDEDDESGHNIILNIISQLRPGCDLTRITLPTFILEKKSMLERVTNQLQFPEFLLQAHSEKDPLKRFLYVMKWYLAGWHIAPKAVKKPLNPVLGEYFTAYWDLPNKQQAYYISEQTSHHPPECAYFYMIPESSIRVDGVVIPKSRFLGNSSAAMMDGSTVLQFLDIKDGNGKPEKYVLTQPNVYVRGILFGKMRIELGDHMIIKSPNFQADIEFKTKGYVFGTYDAIEGTVKDYDGNAYYEISGKWNDVMYLKDLKQPRSSPKVFLDTHKESPLRPKVRPLSEQGEYESRKLWKKVTDALAVRNHPVATEEKFQIEDHQRQLAKKRIEDGVEFHPKLFRRSKPGEDLDYCIYKNIPVDEDPEKQIRSILQIAPILPGQQFTDKFFIPAFEKIKSQKKMIENEKQNPAKQA",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "EEADGTLVYNYLKKTADIFTGSPRP",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_9ILD_real",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "MNMNELVFIDDFDNHVVIMSEVVMRLNSYRQTHYTSTESGGTLIGERRGQHLVITHISEPGQDDVRNRTGLERKGIHHQQKVNDLFQQSNGFIVYLGEWHTHPEDFPHPSFIDIKSWVMGIVATEPMIMLIVGRKDIWIGKKIKNDIKKLKKKMVS",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "IAAAPAFHVSPSREPEPRKINKTMVSG",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_9ILD_decoy",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "MNMNELVFIDDFDNHVVIMSEVVMRLNSYRQTHYTSTESGGTLIGERRGQHLVITHISEPGQDDVRNRTGLERKGIHHQQKVNDLFQQSNGFIVYLGEWHTHPEDFPHPSFIDIKSWVMGIVATEPMIMLIVGRKDIWIGKKIKNDIKKLKKKMVS",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "REIEHAMVIPKSPAFGPAVANTSKPSR",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_9I0E_real",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "APLVGTIRLKDSSSPAVEKTTSSATDGSFTVDVTGLTPPYILKADGTSGGTAVTICSFAAGPGTANINPLSNAALASAAGVSDPAAAVYASPSPAMLETISANLPAAVAALRTQLKPLLDQYGANVHPITAPFTANHTGLDAVLDVIRVQLGAGTMVVANRATNAPIFSAPLMNINGGTFTMGNMSAWSHPQFEK",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "MLAAAAAAAVSGVAATG",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_9I0E_decoy",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "APLVGTIRLKDSSSPAVEKTTSSATDGSFTVDVTGLTPPYILKADGTSGGTAVTICSFAAGPGTANINPLSNAALASAAGVSDPAAAVYASPSPAMLETISANLPAAVAALRTQLKPLLDQYGANVHPITAPFTANHTGLDAVLDVIRVQLGAGTMVVANRATNAPIFSAPLMNINGGTFTMGNMSAWSHPQFEK",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "AGAVASAATLMAAGVAA",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_8EBM_real",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "GSGPAFESYESMELACPAERSGHVAVSDGRHMFVWGGYKSNQVRGLYDFYLPREELWIYNMETGRWKKINTEGDVPPSMSGSCAVCVDRVLYLFGGHHSRGNTNKFYMLDSRSTDRVLQWERIDCQGIPPSSKDKLGVWVYKNKLIFFGGYGYLPEDKVLGTFEFDETSFWNSSHPRGWNDHVHILDTETFTWSQPITTGKAPSPRAAHACATVGNRGFVFGGRYRDARMNDLHYLNLDTWEWNELIPQGICPVGRSWHSLTPVSSDHLFLFGGFTTDKQPLSDAWTYCISKNEWIQFNHPYTEKPRLWHTACASDEGEVIVFGGCANNLLVHHRAAHSNEILIFSVQP",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "NQRFGSNNTSGS",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ },
+ {
+  "name": "B3_8EBM_decoy",
+  "modelSeeds": [
+   "2026"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "GSGPAFESYESMELACPAERSGHVAVSDGRHMFVWGGYKSNQVRGLYDFYLPREELWIYNMETGRWKKINTEGDVPPSMSGSCAVCVDRVLYLFGGHHSRGNTNKFYMLDSRSTDRVLQWERIDCQGIPPSSKDKLGVWVYKNKLIFFGGYGYLPEDKVLGTFEFDETSFWNSSHPRGWNDHVHILDTETFTWSQPITTGKAPSPRAAHACATVGNRGFVFGGRYRDARMNDLHYLNLDTWEWNELIPQGICPVGRSWHSLTPVSSDHLFLFGGFTTDKQPLSDAWTYCISKNEWIQFNHPYTEKPRLWHTACASDEGEVIVFGGCANNLLVHHRAAHSNEILIFSVQP",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "QGSFGNSRSTNN",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ]
+ }
+]
