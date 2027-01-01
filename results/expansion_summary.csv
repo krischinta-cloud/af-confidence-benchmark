@@ -1,0 +1,13 @@
+metric,frozen rule,train recall,expansion recall,decoys admitted,precision,real admitted,of
+pose,pose <= 2.59,0.571,0.407,15,0.7,35,86
+pdockq,pdockq >= 0.3156,0.393,0.349,5,0.857,30,86
+ranking_score,ranking_score >= 0.9,0.393,0.279,2,0.923,24,86
+iptm,iptm >= 0.848,0.464,0.233,1,0.952,20,86
+ipSAE + pose gate,ipsae >= 0.50 and pose <= 1.85,0.5,0.233,1,0.952,20,86
+pair_iptm,pair_iptm >= 0.848,0.464,0.233,1,0.952,20,86
+ipae,ipae <= 1.958,0.214,0.209,1,0.947,18,86
+ipsae,ipsae >= 0.829,0.321,0.128,1,0.917,11,86
+iface_plddt,iface_plddt >= 95.53,0.107,0.105,0,1.0,9,86
+pdockq2,pdockq2 >= 0.8597,0.107,0.081,0,1.0,7,86
+pae_min,pae_min <= 0.782,0.071,0.012,0,1.0,1,86
+n_contacts,n_contacts >= 101,0.036,0.0,2,0.0,0,86
