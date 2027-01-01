@@ -19,23 +19,35 @@ asks that.
 
 ## Design
 
-Each held-out receptor is paired with a peptide taken from a *different*
-complex in the same set. Real and swapped jobs therefore differ only
-in the identity of the peptide chain, exactly as real and scrambled jobs do.
+The arm covers the **136 non-redundant complexes** of the pooled benchmark: the
+50 held-out complexes that survive the redundancy audit in
+`benchmark/redundancy.json`, plus the 86 of the expansion set.
 
-Assignment is a seeded derangement of the peptide list subject to these
-constraints:
+Each receptor is paired with a peptide taken from a *different* complex in the
+same set. Real and swapped jobs therefore differ only in the identity of the
+peptide chain, exactly as real and scrambled jobs do.
+
+Assignment is a seeded perfect matching on the graph of permitted pairs,
+subject to these constraints:
 
 1. No receptor keeps its own peptide.
 2. The donor complex's receptor and the recipient receptor share no UniProt
    accession.
 3. The donor complex's receptor and the recipient receptor share no Pfam or
-   InterPro family annotation. This is the guard against accidentally building a
-   pair that genuinely binds.
-4. Peptide lengths within a pair are kept close, so that any difference between
-   the real and swapped arms cannot be attributed to peptide length.
+   InterPro family annotation.
+4. Peptide lengths within a pair differ by at most 5 residues, so that any
+   difference between the real and swapped arms cannot be attributed to
+   peptide length.
+5. The swapped peptide is at most 34% identical to the real one — the same
+   bound the scrambled decoys had to clear.
 
-The assignment is produced by `code/make_swap_set.py` with a fixed seed and is
+Constraint 3 is satisfied automatically for every possible pairing here, since
+all 136 receptors were selected to be mutually non-redundant at a 4-mer
+containment below 0.05 (the observed worst pair is 0.0492). That is a stronger
+guard than the family annotation alone, and it is why no pairing had to be
+relaxed: every receptor had at least 28 permitted donors.
+
+The assignment is produced by `code/make_swap_set.py` with seed 2026 and is
 recorded in `benchmark/swap_pairs.csv` before any job is submitted.
 
 Prediction settings match the rest of the benchmark: AlphaFold Server, model
@@ -65,9 +77,10 @@ over complexes (a complex contributes its real and its swapped job together).
 
 Recorded so that the result cannot be narrated after the fact:
 
-- Metric AUCs will fall relative to the scrambled arm. The expected landing
-  range for the strongest metrics (interface PAE, ipSAE, pDockQ2) is **0.65 to
-  0.72**, down from roughly 0.80.
+- Metric AUCs will fall relative to the scrambled arm. On the pooled 136 the
+  strongest metrics (ipTM, ranking score, ipSAE) sit at 0.75 against scrambled
+  decoys; the expected landing range against swapped decoys is **0.62 to
+  0.70**.
 - A fall to near 0.55 — metrics unable to distinguish a peptide that belongs
   from one that binds elsewhere — is considered possible and would be reported
   as the headline.
