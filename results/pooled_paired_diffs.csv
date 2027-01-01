@@ -1,0 +1,10 @@
+competitor,gap,ci_lo,ci_hi,p,n,significant
+ipTM,-0.0584,-0.0965,-0.0186,0.0025,136,True
+ranking score,-0.0562,-0.0947,-0.0164,0.0035,136,True
+ipSAE,-0.0518,-0.0926,-0.0102,0.0135,136,True
+chain-pair PAE min,-0.0499,-0.0888,-0.0103,0.014,136,True
+pDockQ2,-0.047,-0.0858,-0.0071,0.0205,136,True
+interface PAE,-0.0466,-0.0837,-0.0079,0.017,136,True
+interface pLDDT,-0.0436,-0.0866,-0.0022,0.038,136,True
+pDockQ,0.0034,-0.0408,0.046,0.8915,136,False
+contact count,0.1868,0.134,0.2392,0.0003,136,True

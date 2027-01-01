@@ -8,3 +8,5 @@ venv/
 *.zip
 holdout_jobs/
 bench_zips/
+expansion_jobs_raw/
+holdout_jobs/

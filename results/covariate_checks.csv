@@ -1,0 +1,7 @@
+metric,auc_res_le_3.0,auc_res_gt_3.0,spearman_resolution_vs_margin,n_le_3.0,n_gt_3.0
+iptm,0.742,0.667,-0.046,71,9
+ipsae,0.73,0.679,-0.074,71,9
+ipae,0.719,0.691,-0.072,71,9
+pose,0.691,0.494,-0.132,71,9
+pdockq2,0.72,0.667,-0.1,71,9
+iface_plddt,0.724,0.58,-0.152,71,9

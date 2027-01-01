@@ -1,0 +1,8 @@
+competitor,gap_136,p_136,gap_127,p_127,sig_136,sig_127
+ipTM,-0.0584,0.0025,-0.05,0.0175,True,True
+ranking score,-0.0562,0.01,-0.0491,0.022,True,True
+ipSAE,-0.0518,0.011,-0.0462,0.0335,True,True
+chain-pair PAE min,-0.0499,0.0115,-0.0452,0.029,True,True
+pDockQ2,-0.047,0.0205,-0.0401,0.056,True,False
+interface PAE,-0.0466,0.019,-0.0393,0.0465,True,True
+interface pLDDT,-0.0436,0.0315,-0.0405,0.051,True,False

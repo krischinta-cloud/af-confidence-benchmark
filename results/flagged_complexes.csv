@@ -1,0 +1,6 @@
+pdb,group,iptm_real,iptm_decoy,separated,rec_name
+8GJG,designed,0.6199999999999999,0.332,True,gluc_A04_0005 Binder
+7UDK,designed,0.55,0.438,True,Designed helical repeat protein (DHR) RPB_LRP2_R4
+9UVQ,membrane,0.254,0.274,False,Oxytocin receptor
+7QBI,membrane,0.9019999999999999,0.36600000000000005,True,Pheromone alpha factor receptor
+8TTG,membrane,0.404,0.40800000000000003,False,Quinolone resistance protein NorA
